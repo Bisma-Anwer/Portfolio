@@ -1,0 +1,19 @@
+:root{
+    --primary: #5E3BEE;
+    --secondary: #1C1E53;
+}
+.navbarr{
+    background-color: #ffffff !important;
+}
+
+.btn-purple{
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.homee{
+    color: var(--primary) !important;
+}
+.dark-purple{
+    color: var(--secondary) !important;
+}
