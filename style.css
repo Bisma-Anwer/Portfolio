@@ -2,6 +2,8 @@
     --primary: #5E3BEE;
     --secondary: #1C1E53;
 }
+/* navbar start */
+
 .navbarr{
     background-color: #ffffff !important;
 }
@@ -17,3 +19,22 @@
 .dark-purple{
     color: var(--secondary) !important;
 }
+.buttonn{
+    background-color: var(--primary);
+    color: white;
+}
+/* navbar end */
+
+
+/* hero section start */
+
+h1 span{
+    color: var(--primary);
+}
+.hero{
+    background-color:#F5FCFF;
+}
+.dark{
+    color:var(--secondary);
+}
+/* hero section end */
