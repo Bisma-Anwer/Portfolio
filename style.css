@@ -1,6 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box !important;
+}
 :root{
     --primary: #5E3BEE;
     --secondary: #1C1E53;
+    --tertiary: #F5FCFF;
 }
 /* navbar start */
 
@@ -32,9 +38,16 @@ h1 span{
     color: var(--primary);
 }
 .hero{
-    background-color:#F5FCFF;
+    background-color: var(--tertiary);
 }
 .dark{
     color:var(--secondary);
 }
 /* hero section end */
+/* card start */
+.cards{
+    background-color: var(--tertiary);
+    border: 10px solid white;
+    border-radius: 20px;
+}
+/* card end */
